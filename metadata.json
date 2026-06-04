@@ -1,0 +1,6 @@
+{
+  "name": "القارئ الذكي OCR",
+  "description": "منصة احترافية للتعرف الضوئي على المستندات والصور العربية مدعومة بـ Mistral OCR مع تصدير Markdown وتحليل الدقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
