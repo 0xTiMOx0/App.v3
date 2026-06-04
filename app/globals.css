@@ -1,0 +1,144 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 40 30% 97%;
+    --foreground: 200 18% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 200 18% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 200 18% 12%;
+
+    --primary: 178 62% 26%;
+    --primary-foreground: 40 30% 97%;
+
+    --secondary: 180 16% 92%;
+    --secondary-foreground: 200 18% 18%;
+
+    --muted: 180 14% 94%;
+    --muted-foreground: 200 8% 42%;
+
+    --accent: 28 88% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 48%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 152 56% 36%;
+    --success-foreground: 0 0% 100%;
+
+    --warning: 38 92% 50%;
+    --warning-foreground: 30 40% 12%;
+
+    --border: 180 12% 86%;
+    --input: 180 12% 86%;
+    --ring: 178 62% 26%;
+
+    --radius: 0.75rem;
+  }
+
+  .dark {
+    --background: 200 24% 8%;
+    --foreground: 40 20% 92%;
+
+    --card: 200 22% 11%;
+    --card-foreground: 40 20% 92%;
+
+    --popover: 200 22% 11%;
+    --popover-foreground: 40 20% 92%;
+
+    --primary: 172 58% 44%;
+    --primary-foreground: 200 24% 8%;
+
+    --secondary: 200 16% 18%;
+    --secondary-foreground: 40 20% 92%;
+
+    --muted: 200 16% 16%;
+    --muted-foreground: 200 10% 62%;
+
+    --accent: 28 88% 56%;
+    --accent-foreground: 200 24% 8%;
+
+    --destructive: 0 62% 52%;
+    --destructive-foreground: 0 0% 100%;
+
+    --success: 152 50% 46%;
+    --success-foreground: 200 24% 8%;
+
+    --warning: 38 90% 56%;
+    --warning-foreground: 30 40% 12%;
+
+    --border: 200 14% 22%;
+    --input: 200 14% 22%;
+    --ring: 172 58% 44%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+}
+
+/* Markdown rendering for OCR output */
+.prose-ocr {
+  @apply text-[15px] leading-relaxed text-foreground;
+}
+.prose-ocr h1 {
+  @apply text-2xl font-bold mt-6 mb-3 text-foreground;
+}
+.prose-ocr h2 {
+  @apply text-xl font-bold mt-5 mb-2 text-foreground;
+}
+.prose-ocr h3 {
+  @apply text-lg font-semibold mt-4 mb-2 text-foreground;
+}
+.prose-ocr p {
+  @apply my-3;
+}
+.prose-ocr ul {
+  @apply list-disc my-3 ps-6 space-y-1;
+}
+.prose-ocr ol {
+  @apply list-decimal my-3 ps-6 space-y-1;
+}
+.prose-ocr blockquote {
+  @apply border-s-4 border-primary/40 ps-4 italic text-muted-foreground my-3;
+}
+.prose-ocr table {
+  @apply w-full my-4 border-collapse text-sm;
+}
+.prose-ocr th {
+  @apply border border-border bg-muted px-3 py-2 text-start font-semibold;
+}
+.prose-ocr td {
+  @apply border border-border px-3 py-2 align-top;
+}
+.prose-ocr code {
+  @apply font-mono text-sm bg-muted px-1.5 py-0.5 rounded;
+}
+.prose-ocr img {
+  @apply rounded-lg my-4 max-w-full;
+}
+.prose-ocr a {
+  @apply text-primary underline underline-offset-2;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-border rounded-full;
+}
